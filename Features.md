@@ -2,7 +2,15 @@
 | Elixir | Elm | Elmchemy | implemented? |
 | --- | --- | --- | --- |
 | var | let in | let in | yes |
-atom | none | Types == atoms | yes
+atom | none | Types constructors -> atoms | yes
+none | type | type | yes
+list | list | list | yes
+none | Maybe | Maybe | yes
+none | Just a | Just a > {a} | yes
+nil | Nothing | Nothing -> nil | yes but to be changed to {nil} 
+fn/0 | none | none | not planned 
+fn/1 | \\a | \\a | yes 
+fn/x | \\a b... | lambdas translate to curried fn/1. Other lambdas can be expressed with (flambda arity f) | yes
 tuple | tuples | tuples with first atom == types with params & normal tuples | yes
 charlist | String | none | TBD
 binary (string)  | none | String | yes
