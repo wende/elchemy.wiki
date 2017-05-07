@@ -25,3 +25,6 @@ none | comparable | comparable = term | 1/2
 tests | tests | - - | planned 
 doctest | no | one line doctest | yes
 @doc | {-\| -} | {-\| -} | yes 
+destructuring in function head | same | same | yes
+destructuring asignment | let in destruct | none | to be implemented 
+destructuring in case | same | same | yes
